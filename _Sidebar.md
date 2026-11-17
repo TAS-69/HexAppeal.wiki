@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Shape controls](Shape-controls)
 - [Wardrobe](Wardrobe)
+- [Outfit visibility](Outfit-Visibility)
 - [Settings & paths](Settings-and-paths)
 - [Compatibility](Compatibility)
 
@@ -13,6 +14,7 @@
 - [Asset patches](SDK-asset-patches)
 - [Examples](SDK-examples)
 - [API reference](SDK-reference)
+- [Outfit visibility support](SDK-Outfit-Visibility)
 - [Building](Building)
 
 [Credits](Credits) · [Versioning](Versioning)
