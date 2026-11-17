@@ -1,6 +1,6 @@
 # Hex Appeal
 
-<img src="https://raw.githubusercontent.com/TAS-69/HexAppeal/main/docs/assets/logo.png" alt="Hex Appeal" width="340">
+<img src="https://github.com/TAS-69/HexAppeal/blob/main/docs/assets/logo.png?raw=true" alt="Hex Appeal" width="340">
 
 **Choose a witch. Shape the body. Pick an outfit.**
 
@@ -15,9 +15,10 @@ Start with [Installation](Installation), then open the game panel with **F9**. Y
 | Check conflicts or a problem | [Compatibility](Compatibility) |
 | Add my own outfit | [SDK quick start](SDK-quick-start) |
 | Author removable parts or alternate models | [SDK asset patches](SDK-asset-patches) |
+| Build combined variants or a custom renderer | [Advanced SDK examples](SDK-examples) |
 | Look up the API | [SDK reference](SDK-reference) |
 | Build or package the source | [Building](Building) |
 | Check dependencies and how they are used | [Credits](Credits) |
 | Understand release numbering | [Versioning](Versioning) |
 
-<img src="https://raw.githubusercontent.com/TAS-69/HexAppeal/main/docs/assets/bodyshaping.png" alt="Actual shape panel beside Elowen in game" width="100%">
+<img src="https://github.com/TAS-69/HexAppeal/blob/main/docs/assets/bodyshaping.png?raw=true" alt="Actual shape panel beside Elowen in game" width="100%">
