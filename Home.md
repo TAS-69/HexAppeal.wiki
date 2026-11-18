@@ -1,6 +1,6 @@
 # Hex Appeal
 
-<img src="https://github.com/TAS-69/HexAppeal/blob/main/docs/assets/logo.png?raw=true" alt="Hex Appeal" width="340">
+<img src="https://github.com/TAS-69/HexAppeal/blob/v1.0.1/docs/assets/logo.png?raw=true" alt="Hex Appeal" width="340">
 
 **Choose a witch. Shape the body. Pick an outfit.**
 
@@ -9,6 +9,7 @@ Start with [Installation](Installation), then open the game panel with **F9**. Y
 | I want to… | Read this |
 | --- | --- |
 | Install or remove the mod | [Installation](Installation) |
+| Choose VENUS or original witch bodies | [Body options](Body-options) |
 | Mix shapes and change proportions | [Shape controls](Shape-controls) |
 | Change outfits, colours or underwear | [Wardrobe](Wardrobe) |
 | Remove supported clothing and restore it | [Hide outfit](Outfit-Visibility) |
@@ -23,4 +24,4 @@ Start with [Installation](Installation), then open the game panel with **F9**. Y
 | Check dependencies and how they are used | [Credits](Credits) |
 | Understand release numbering | [Versioning](Versioning) |
 
-<img src="https://github.com/TAS-69/HexAppeal/blob/main/docs/assets/bodyshaping.png?raw=true" alt="Actual shape panel beside Elowen in game" width="100%">
+<img src="https://github.com/TAS-69/HexAppeal/blob/v1.0.1/docs/assets/bodyshaping.png?raw=true" alt="Actual shape panel beside Elowen in game" width="100%">

@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Body options and dependencies](Body-options)
 - [Shape controls](Shape-controls)
 - [Wardrobe](Wardrobe)
 - [Outfit visibility](Outfit-Visibility)
@@ -14,6 +15,7 @@
 - [Asset patches](SDK-asset-patches)
 - [Examples](SDK-examples)
 - [API reference](SDK-reference)
+- [An outfit with its own underwear](SDK-Base-Underwear-Policy)
 - [Outfit visibility support](SDK-Outfit-Visibility)
 - [Building](Building)
 
