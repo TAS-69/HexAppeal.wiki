@@ -2,7 +2,7 @@
 
 Select one witch or **All witches**. Changes save automatically and apply when the matching witch is available. No Apply button is needed.
 
-<img src="https://github.com/TAS-69/HexAppeal/blob/v1.0.1/docs/assets/shape-pad.svg?raw=true" alt="Nine shape combinations and independent proportion sliders" width="820">
+<img src="https://github.com/TAS-69/HexAppeal/blob/v1.0.2/docs/assets/shape-pad.svg?raw=true" alt="Nine shape combinations and independent proportion sliders" width="820">
 
 ## The pad
 
@@ -14,7 +14,7 @@ VENUS uses the actual installed VENUS Human/Elf body with neutral native deforma
 
 ## Height and Weight
 
-Both are separate from the pad and from each other. **Shortest height with maximum Weight is valid.** Height scales the full rig proportionally by up to ±10%. Weight adjusts waist and limbs, while keeping the selected breast/butt shaping parameters. Weight uses the native shaping adapter directly and needs no outfit dependency. It is a native approximation informed by an earlier visual body reference, not a live mesh refit or an exact recreation. Dancer integration is excluded from this package. See [Weight controls](https://github.com/TAS-69/HexAppeal/blob/v1.0.1/docs/WEIGHT-CONTROLS.md).
+Both are separate from the pad and from each other. **Shortest height with maximum Weight is valid.** Height scales the full rig proportionally by up to ±10%. Weight adjusts waist and limbs, while keeping the selected breast/butt shaping parameters. Weight uses the native shaping adapter directly and needs no outfit dependency. It is a native approximation informed by an earlier visual body reference, not a live mesh refit or an exact recreation. Dancer integration is excluded from this package. See [Weight controls](https://github.com/TAS-69/HexAppeal/blob/v1.0.2/docs/WEIGHT-CONTROLS.md).
 
 ## Profiles and status
 
