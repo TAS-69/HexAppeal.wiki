@@ -7,7 +7,9 @@
 - [Wardrobe](Wardrobe)
 - [Outfit visibility](Outfit-Visibility)
 - [Settings & paths](Settings-and-paths)
+- [Skin setup](Skin-setup)
 - [Compatibility](Compatibility)
+- [Releases](Versioning)
 
 **OUTFIT CREATORS**
 
@@ -19,4 +21,4 @@
 - [Outfit visibility support](SDK-Outfit-Visibility)
 - [Building](Building)
 
-[Credits](Credits) · [Versioning](Versioning)
+[Credits](Credits) · [Releases & versioning](Versioning)

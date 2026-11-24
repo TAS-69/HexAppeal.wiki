@@ -2,7 +2,7 @@
 
 Your outfit stays in **your mod**. A small provider plugin tells Wardrobe its real name, options and resource readiness. Hex Appeal supplies the menu, saved choices, witch targeting and quick-panel pins. No outfit files are copied into Hex Appeal.
 
-<img src="https://github.com/TAS-69/HexAppeal/blob/v1.0.2/docs/assets/wardrobe-flow.svg?raw=true" alt="Outfit assets and provider registration connect to Wardrobe; saved effective options return to the outfit" width="900">
+<img src="https://github.com/TAS-69/HexAppeal/blob/v1.1.2/docs/assets/wardrobe-flow.svg?raw=true" alt="Outfit assets and provider registration connect to Wardrobe; saved effective options return to the outfit" width="900">
 
 ## Pick a route
 
