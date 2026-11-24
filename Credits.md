@@ -1,6 +1,6 @@
 # Dependencies and credits
 
-See [Dependency use & credits](https://github.com/TAS-69/HexAppeal/blob/v1.1.2/DEPENDENCIES-AND-REFERENCES.md) for each mod, the development/reference use, the final runtime use and the distribution boundary.
+See [Dependency use & credits](https://github.com/TAS-69/HexAppeal/blob/main/DEPENDENCIES-AND-REFERENCES.md) for each mod, the development/reference use, the final runtime use and the distribution boundary.
 
 The [installation guide](Installation) lists required and optional downloads. The [SDK patch guide](SDK-asset-patches) explains what outfit creators can add themselves. Full compiled-code notices are retained in `runtime/licenses/`.
 

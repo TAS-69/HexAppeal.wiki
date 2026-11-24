@@ -1,6 +1,6 @@
 # Hex Appeal
 
-<img src="https://github.com/TAS-69/HexAppeal/blob/v1.1.2/docs/assets/logo.png?raw=true" alt="Hex Appeal" width="340">
+<img src="https://github.com/TAS-69/HexAppeal/blob/main/docs/assets/logo.png?raw=true" alt="Hex Appeal" width="340">
 
 **Choose a witch. Shape the body. Pick an outfit.**
 
@@ -27,4 +27,4 @@ The current release is **1.1.2** (23 November 2026). See [what changed in each r
 | Check dependencies and how they are used | [Credits](Credits) |
 | See what changed in each release | [Releases & versioning](Versioning) |
 
-<img src="https://github.com/TAS-69/HexAppeal/blob/v1.1.2/docs/assets/bodyshaping.png?raw=true" alt="Actual shape panel beside Elowen in game" width="100%">
+<img src="https://github.com/TAS-69/HexAppeal/blob/main/docs/assets/bodyshaping.png?raw=true" alt="Actual shape panel beside Elowen in game" width="100%">
