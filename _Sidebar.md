@@ -5,6 +5,7 @@
 - [Body options and dependencies](Body-options)
 - [Shape controls](Shape-controls)
 - [Wardrobe](Wardrobe)
+- [Character add-ons](Character-add-ons)
 - [Outfit visibility](Outfit-Visibility)
 - [Settings & paths](Settings-and-paths)
 - [Skin setup](Skin-setup)
