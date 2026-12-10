@@ -1,12 +1,13 @@
 # Releases and versioning
 
-**The current release is 1.2.0.** Every public version is listed below, newest first. The [changelog](https://github.com/TAS-69/HexAppeal/blob/main/CHANGELOG.md) has the full notes for each one.
+**The current release is 1.2.1.** Every public version is listed below, newest first. The [changelog](https://github.com/TAS-69/HexAppeal/blob/main/CHANGELOG.md) has the full notes for each one.
 
 ## Release history
 
 | Version | Released | Highlights |
 | --- | --- | --- |
-| **1.2.0** | 4 Dec 2026 | Shape handoff to Two Reasons Body Physics Remake 1.0.1 and 1.0.2 on 2.06. Instant Surgery Remake 1.0.2 verified. Newer plugin versions show Compatible once they pass live checks. Venus refit finds deeply nested outfit mods and notices updated pieces. Saved outfits reach characters missing from the game's loaded-character list. Source updated. |
+| **1.2.1** | 10 Dec 2026 | Crimson Desert's 10 December 2026 update (Steam): what the update hid is learned from the running game, and Shape, Weight, Wardrobe, the **[HA] Wardrobe** row and the Interact preview work again. Outfit range follows the character you steer. Instant Surgery Remake and Two Reasons Body Physics Remake 1.0.3 checked. |
+| 1.2.0 | 4 Dec 2026 | Shape handoff to Two Reasons Body Physics Remake 1.0.1 and 1.0.2 on 2.06. Instant Surgery Remake 1.0.2 verified. Newer plugin versions show Compatible once they pass live checks. Venus refit finds deeply nested outfit mods and notices updated pieces. Saved outfits reach characters missing from the game's loaded-character list. Source updated. |
 | 1.1.9 | 2 Dec 2026 | Crimson Desert 2.06.01 (Steam) support for the native **[HA] Wardrobe**. Venus Body for Damiane 2.7 verified. Works with Instant Surgery Remake 1.0.1. Source updated. |
 | 1.1.8 | 30 Nov 2026 | Experimental Venus refit on the Wardrobe tab, with advanced settings. Spouse Overhaul 0.6.1 verified. Source updated. |
 | 1.1.7 | 29 Nov 2026 | Hexe Marie is built in, with Shape and Wardrobe, the Venus body in VENUS mode and her own body in Vanilla. She works as a Dusk and Dawn companion. Character packs can use 249 records. Source updated. |
@@ -30,7 +31,7 @@
 
 Each release is one player download, `HexAppeal-<version>.zip`, containing the runtime, both body choices and the default outfit refits. The optional **Source** and **Wardrobe SDK** downloads were published with 1.0.0 to 1.0.4 and again with 1.1.2 and 1.1.3. 1.1.4 to 1.2.0 update the Source and keep the 1.1.3 SDK. The 1.1.3 to 1.2.0 releases also have a bundle with the player ZIP, Source, Wardrobe SDK and six [character packs](Character-add-ons).
 
-Superseded downloads stay under Old files on Nexus. Checksums and the verification records ([1.2.0](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.2.0.md), [1.1.9](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.9.md), [1.1.8](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.8.md), [1.1.7](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.7.md), [1.1.6](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.6.md), [1.1.5](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.5.md), [1.1.4](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.4.md), [1.1.3](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.3.md), [1.1.2](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.2.md), [1.0.2](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.0.2.md), [1.0.1](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.0.1.md), [1.0.0](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.0.0.md)) identify the exact files.
+Superseded downloads stay under Old files on Nexus. Checksums and the verification records ([1.2.1](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.2.1.md), [1.2.0](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.2.0.md), [1.1.9](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.9.md), [1.1.8](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.8.md), [1.1.7](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.7.md), [1.1.6](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.6.md), [1.1.5](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.5.md), [1.1.4](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.4.md), [1.1.3](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.3.md), [1.1.2](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.1.2.md), [1.0.2](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.0.2.md), [1.0.1](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.0.1.md), [1.0.0](https://github.com/TAS-69/HexAppeal/blob/main/docs/VERIFICATION-1.0.0.md)) identify the exact files.
 
 ## How versions are numbered
 
